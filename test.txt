@@ -1,1 +1,8 @@
-i am master
+<<<<<<< HEAD
+i am login3
+=======
+i am master3
+>>>>>>> master3
+
+
+
